@@ -8,7 +8,10 @@ Code for the Paper: "SurfMark3D: Surface-Based Hybrid Graph Convolution Framewor
 Download the Precomputed .pt for train and val as well as the Trained Weights from:
 https://drive.google.com/file/d/19HFsuyFDtXVHr4QK9HRtf7SqiJz45SLr/view?usp=sharing
 
-NOTE: Full Dataset will be released upon acceptance. Dataset is available in: https://zenodo.org/records/20711175
+NOTE: Dataset is available in: https://zenodo.org/records/20711175. Due to ongoing legal formalities related to licensing and a pending patent application, access to the dataset is currently restricted. We are working towards making the dataset available to interested researchers on a request basis through Zenodo, where access will be granted upon approval of the individual request.
+
+We expect this request-based access to be available in the near future and will update this issue once the dataset is ready for access.
+Apologies for the temporary restriction, and thank you for your patience and interest in our work!
 
 
 Place the precomputed .pt files in \data and place the "weights" folder in the main directory.
